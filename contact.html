@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact | Shykha Bintey Mosharef</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-layer" aria-hidden="true"></div>
+  <div class="page-transition active" id="page-transition" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-text">Shykha<span class="brand-dot">.</span>dev</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link active" href="contact.html">Contact</a>
+        <a class="nav-link cta-link" href="contact.html">Let's Talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="page-hero">
+      <div class="page-hero-inner reveal-up">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Open to collaborate</span>
+        </div>
+        <h1 class="page-hero-title">Get In Touch</h1>
+        <p class="page-hero-desc">Have a question, want to collaborate, or just say hello? Fill out the form and I'll get back to you as soon as possible.</p>
+      </div>
+    </section>
+
+    <section class="section-wrap" style="padding-top:30px;">
+      <div class="contact-container reveal-up">
+
+        <div class="contact-left">
+          <div class="contact-card-panel">
+            <p class="section-tag" style="margin-bottom: 6px;">Direct Reach</p>
+            <h2 class="subsection-title" style="margin-top: 0; font-size: 22px;">Contact Information</h2>
+            <div class="contact-info">
+              <a class="contact-row" href="mailto:shykhamosharef321@gmail.com">
+                <span class="contact-label">Email</span>
+                <span class="contact-value">shykhamosharef321@gmail.com</span>
+              </a>
+              <a class="contact-row" href="tel:+8801865960688">
+                <span class="contact-label">Phone</span>
+                <span class="contact-value">+8801865960688</span>
+              </a>
+              <div class="contact-row">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">351, East Kazipara, Mirpur, Dhaka-1216</span>
+              </div>
+            </div>
+
+            <div class="online-block">
+              <p class="section-tag" style="margin-bottom: 6px;">Social &amp; Messaging</p>
+              <h3 class="subsection-title" style="margin-top: 0; font-size: 19px;">Find Me Online</h3>
+              <ul class="online-links-grid">
+                <li>
+                  <a class="online-pill" href="https://github.com/Shykha-mosharef" target="_blank" rel="noopener">
+                    <span class="online-name">GitHub</span>
+                    <span class="online-handle">@Shykha-mosharef</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="online-pill" href="https://www.facebook.com/the.shykha277" target="_blank" rel="noopener">
+                    <span class="online-name">Facebook</span>
+                    <span class="online-handle">the.shykha277</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="online-pill" href="https://wa.me/8801865960688" target="_blank" rel="noopener">
+                    <span class="online-name">WhatsApp</span>
+                    <span class="online-handle">+8801865960688</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="online-pill" href="https://t.me/+8801865960688" target="_blank" rel="noopener">
+                    <span class="online-name">Telegram</span>
+                    <span class="online-handle">+8801865960688</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-right">
+          <form id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Your Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email address" required />
+            </div>
+            <div class="form-group">
+              <label for="sub">Subject</label>
+              <input type="text" id="sub" name="subject" placeholder="What is this about?" required />
+            </div>
+            <div class="form-group">
+              <label for="inquiry-type">Inquiry Type</label>
+              <select id="inquiry-type" name="inquiry_type" required>
+                <option value="" disabled selected>Select an option</option>
+                <option value="collaboration">Project Collaboration</option>
+                <option value="job">Job / Internship Opportunity</option>
+                <option value="question">General Question</option>
+                <option value="feedback">Feedback</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Preferred Response Method</label>
+              <div class="radio-group">
+                <label class="radio-label">
+                  <input type="radio" name="response_method" value="email" checked />
+                  <span>Email</span>
+                </label>
+                <label class="radio-label">
+                  <input type="radio" name="response_method" value="phone" />
+                  <span>Phone</span>
+                </label>
+              </div>
+            </div>
+            <div class="form-group">
+              <label class="checkbox-label">
+                <input type="checkbox" name="newsletter" value="yes" />
+                <span>I'd like to stay updated about future projects</span>
+              </label>
+            </div>
+            <div class="form-group">
+              <label for="msg">Your Message</label>
+              <textarea id="msg" name="message" placeholder="Write your message here..." rows="5" required></textarea>
+            </div>
+            <button class="btn primary" type="submit">
+              <span>Send Message</span>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <span class="footer-brand">Shykha<span class="brand-dot">.</span>dev</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://github.com/Shykha-mosharef" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2024 Shykha Bintey Mosharef. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <script src="script.js"></script>
+</body>
+</html>

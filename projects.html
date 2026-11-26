@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Projects | Shykha Bintey Mosharef</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="bg-layer" aria-hidden="true"></div>
+  <div class="page-transition active" id="page-transition" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-text">Shykha<span class="brand-dot">.</span>dev</span>
+      </a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link active" href="projects.html">Projects</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link cta-link" href="contact.html">Let's Talk</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+      <div class="page-hero-inner reveal-up">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Featured Work</span>
+        </div>
+        <h1 class="page-hero-title">My Projects</h1>
+        <p class="page-hero-desc">Here are projects I've built during my engineering journey. Each one taught me something new about solving real problems with code.</p>
+      </div>
+    </section>
+
+    <!-- ===== PROJECT CARDS ===== -->
+    <section class="section-wrap" style="padding-top:30px;">
+      <div class="projects-grid">
+
+        <article class="project-card reveal-up"
+                 data-title="SSMS: Smart Student Management System"
+                 data-desc="AI-powered student management platform enabling admins, teachers, and students to manage admissions, attendance, marks, and assignments efficiently.
+
+Technologies: Python, AI, Computer Vision, SQL, Web Development"
+                 data-link="#">
+          <div class="project-visual v1">
+            <span class="project-num">01</span>
+          </div>
+          <div class="project-info">
+            <h3>Smart Student Management</h3>
+            <p class="project-desc">AI-powered platform for managing admissions, attendance, marks and assignments.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">AI</span>
+              <span class="tag">SQL</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up delay-1"
+                 data-title="DBTCS: Density-Based Traffic Control System"
+                 data-desc="Real-time traffic signal system that adjusts signal timings based on vehicle density to reduce congestion and optimize traffic flow.
+
+Technologies: PIC Microcontroller, Sensors, Embedded C"
+                 data-link="#">
+          <div class="project-visual v2">
+            <span class="project-num">02</span>
+          </div>
+          <div class="project-info">
+            <h3>Traffic Control System</h3>
+            <p class="project-desc">Real-time signal system adjusting timings based on vehicle density.</p>
+            <div class="project-tags">
+              <span class="tag">Microcontroller</span>
+              <span class="tag">Sensors</span>
+              <span class="tag">Embedded C</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal-up delay-2"
+                 data-title="Banglish: Custom Programming Language"
+                 data-desc="A Bengali-transliterated programming language built with Python and Lark parser. Supports loops, conditionals, functions, and basic operations.
+
+Technologies: Python, Lark Parser, Compiler Concepts"
+                 data-link="#">
+          <div class="project-visual v3">
+            <span class="project-num">03</span>
+          </div>
+          <div class="project-info">
+            <h3>Banglish Language</h3>
+            <p class="project-desc">A Bengali-transliterated programming language with loops, conditionals &amp; functions.</p>
+            <div class="project-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Compiler</span>
+              <span class="tag">Lark</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <div class="section-divider"><div class="divider-line"></div></div>
+
+    <!-- ===== PROJECT SUMMARY TABLE ===== -->
+    <section class="section-wrap">
+      <div class="reveal-up">
+        <p class="section-tag">Project Summary</p>
+        <h2 class="section-title">At a Glance</h2>
+        <div class="table-wrap">
+          <table class="skills-table">
+            <thead>
+              <tr>
+                <th>Project Name</th>
+                <th>Technologies</th>
+                <th>Type</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Smart Student Management (SSMS)</td>
+                <td>Python, AI, CV, SQL</td>
+                <td>Software</td>
+                <td><span class="level-badge advanced">Completed</span></td>
+              </tr>
+              <tr>
+                <td>Density-Based Traffic Control</td>
+                <td>PIC Microcontroller, Embedded C</td>
+                <td>Hardware + Software</td>
+                <td><span class="level-badge advanced">Completed</span></td>
+              </tr>
+              <tr>
+                <td>Banglish Programming Language</td>
+                <td>Python, Lark Parser</td>
+                <td>Compiler / Language</td>
+                <td><span class="level-badge advanced">Completed</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-divider"><div class="divider-line"></div></div>
+
+    <!-- ===== KEY LEARNINGS ===== -->
+    <section class="section-wrap">
+      <div class="reveal-up">
+        <p class="section-tag">Takeaways</p>
+        <h2 class="section-title">What I Learned</h2>
+        <ol class="styled-ol">
+          <li><p class="cv-text">How to design and implement <strong>AI-powered systems</strong> using Python and Computer Vision for real-world applications.</p></li>
+          <li><p class="cv-text">Working with <strong>microcontrollers and sensors</strong> to build embedded systems that interact with the physical world.</p></li>
+          <li><p class="cv-text">Understanding <strong>compiler design concepts</strong>: lexing, parsing, and AST generation by building a programming language from scratch.</p></li>
+          <li><p class="cv-text">The importance of <strong>team collaboration</strong>, version control, and clean code practices in software development.</p></li>
+        </ol>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <span class="footer-brand">Shykha<span class="brand-dot">.</span>dev</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://github.com/Shykha-mosharef" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2024 Shykha Bintey Mosharef. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-overlay"></div>
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" aria-label="Close">&times;</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-desc"></p>
+      <a id="modal-link" class="btn primary" href="#" target="_blank" rel="noopener">View Project</a>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scroll-progress"></div>
+  <script src="script.js"></script>
+</body>
+</html>

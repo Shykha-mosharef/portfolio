@@ -1,222 +1,381 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Shykha Bintey Mosharef — Portfolio</title>
-
-  <!-- External CSS -->
+  <title>Shykha Bintey Mosharef | Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
-  <header class="site-header">
-    <div class="nav">
-      <div class="brand">
-        <div class="logo" aria-hidden="true">SBM</div>
-        <div>
-          <div class="name">Shykha Bintey Mosharef</div>
-          <div class="meta">CSE — Daffodil International University</div>
-        </div>
-      </div>
+
+  <!-- ===== BACKGROUND LAYER ===== -->
+  <div class="bg-layer" aria-hidden="true"></div>
+
+  <!-- ===== PAGE TRANSITION CURTAIN ===== -->
+  <div class="page-transition active" id="page-transition" aria-hidden="true"></div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="site-header" id="site-header">
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-text">Shykha<span class="brand-dot">.</span>dev</span>
+      </a>
 
       <button id="nav-toggle" class="nav-toggle" aria-label="Open menu" aria-expanded="false">
         <span class="hamburger"></span>
       </button>
 
       <nav class="nav-links" id="nav-links">
-        <a class="nav-link" href="#home">Home</a>
-        <a class="nav-link" href="#about">About</a>
-        <a class="nav-link" href="#cv">CV</a>
-        <a class="nav-link" href="#projects">Projects</a>
-        <a class="nav-link" href="#contact">Contact</a>
+        <a class="nav-link active" href="index.html">Home</a>
+        <a class="nav-link" href="projects.html">Projects</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a class="nav-link cta-link" href="contact.html">Let's Talk</a>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- HOME -->
+
+    <!-- ===== HERO ===== -->
     <section id="home" class="hero">
-      <div class="hero-left">
-        <h1 class="title"><span id="typed">Hello — I'm Shykha</span></h1>
-        <p class="lead">3rd-year Computer Science & Engineering student. I build with C, C++, Python and SQL — solving problems and shipping projects.</p>
+      <div class="hero-content">
+        <div class="hero-left">
+          <div class="hero-badge reveal-up">
+            <span class="badge-dot"></span>
+            <span>Available for opportunities</span>
+          </div>
+          <h1 class="hero-name reveal-up delay-1">
+            Hi, I'm <span class="accent-text">Shykha</span>
+          </h1>
+          <h2 class="hero-title reveal-up delay-2">Software Engineer</h2>
+          <p class="hero-desc reveal-up delay-3">I build clean, efficient software solutions with C, C++, Python &amp;
+            SQL. Passionate about turning complex problems into reliable code.</p>
 
-        <div class="cta">
-          <a class="btn" href="#cv">Download CV</a>
-          <a class="btn outline" href="#projects">See Projects</a>
+          <div class="hero-btns reveal-up delay-4">
+            <a class="btn primary" href="projects.html">
+              <span>View My Work</span>
+            </a>
+            <a class="btn glass" href="https://drive.google.com/uc?export=download&id=1brrwVpmoLIYWaFWHMk8vuH5tX-eML8Lt"
+              target="_blank" rel="noopener">
+              <span>Download CV</span>
+            </a>
+          </div>
+
+          <div class="hero-stack reveal-up delay-5">
+            <span class="stack-label">Tech Stack</span>
+            <div class="stack-pills">
+              <span class="stack-pill">C/C++</span>
+              <span class="stack-pill">Python</span>
+              <span class="stack-pill">SQL</span>
+              <span class="stack-pill">Linux</span>
+            </div>
+          </div>
         </div>
 
-        <div class="skill-bars" aria-hidden="true">
-          <div class="skill">
-            <label>C / C++</label>
-            <div class="bar"><div class="bar-fill" data-fill="85%"></div></div>
+        <div class="hero-right reveal-up delay-2">
+          <div class="hero-img-container">
+            <div class="hero-img-bg"></div>
+            <img class="hero-photo" src="asset/profile.png" alt="Shykha Bintey Mosharef - Software Engineer" />
+            <div class="hero-img-ring"></div>
           </div>
-          <div class="skill">
-            <label>Python</label>
-            <div class="bar"><div class="bar-fill" data-fill="78%"></div></div>
+          <div class="hero-float-card float-card-1 reveal-up delay-4">
+            <span class="float-num">3+</span>
+            <span class="float-label">Projects Built</span>
           </div>
-          <div class="skill">
-            <label>SQL & Linux</label>
-            <div class="bar"><div class="bar-fill" data-fill="72%"></div></div>
+          <div class="hero-float-card float-card-2 reveal-up delay-5">
+            <span class="float-num">8+</span>
+            <span class="float-label">Technologies</span>
           </div>
         </div>
       </div>
-
-      <aside class="hero-right card">
-        <img class="profile-photo" src="Shy.jpeg" alt="Shykha profile photo" />
-        <div class="contact-mini">
-          <div><strong>Location:</strong> Dhaka, Bangladesh</div>
-          <div><strong>Phone:</strong> +8801865960688</div>
-          <div><strong>Email:</strong> <a href="mailto:shykhamosharef321@gmail.com">shykhamosharef321@gmail.com</a></div>
-        </div>
-      </aside>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about" class="container section card reveal">
-      <h2>About me</h2>
-      <p>Proficient in C, C++, Python, SQL and Linux with a strong foundation in algorithms, data structures, compiler design and operating systems. I enjoy building software solutions and collaborating with teams.</p>
+    <div class="section-divider">
+      <div class="divider-line"></div>
+    </div>
 
-      <div class="grid-2">
-        <div class="card small-pad">
-          <h3>Skills</h3>
-          <div class="skills">
-            <span class="pill">C</span>
-            <span class="pill">C++</span>
-            <span class="pill">Python</span>
-            <span class="pill">SQL</span>
-            <span class="pill">Linux</span>
-            <span class="pill">Web dev</span>
-            <span class="pill">Algorithms</span>
-            <span class="pill">Data Structures</span>
-          </div>
-        </div>
+    <!-- ===== ABOUT ME ===== -->
+    <section id="about" class="section-wrap">
+      <div class="about-grid">
+        <div class="about-left reveal-left">
+          <p class="section-tag">About Me</p>
+          <h2 class="section-title">Building Technology<br />That Solves Real Problems</h2>
+          <p class="section-desc">I'm a Computer Science &amp; Engineering student at Daffodil International University
+            with a strong foundation in algorithms, data structures, compiler design, and operating systems.</p>
+          <p class="section-desc">I believe great software starts with understanding the problem deeply, writing clean
+            code, and iterating with purpose.</p>
 
-        <div class="card small-pad">
-          <h3>Interests & Soft skills</h3>
-          <ul>
-            <li>Photography & Video editing</li>
-            <li>Leadership — Class Representative</li>
-            <li>Problem solving & communication</li>
+          <h3 class="subsection-title">Interests &amp; Soft Skills</h3>
+          <ul class="styled-list">
+            <li>Photography &amp; Video Editing</li>
+            <li>Leadership: Class Representative</li>
+            <li>Problem Solving &amp; Communication</li>
+            <li>Team Collaboration</li>
           </ul>
+
+          <a class="btn outline small" href="projects.html">See My Projects</a>
+        </div>
+
+        <div class="about-right reveal-right">
+          <p class="section-tag">Skills &amp; Proficiency</p>
+          <div class="table-wrap">
+            <table class="skills-table">
+              <thead>
+                <tr>
+                  <th>Skill / Tool</th>
+                  <th>Category</th>
+                  <th>Level</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>C / C++</td>
+                  <td>Programming</td>
+                  <td><span class="level-badge advanced">Advanced</span></td>
+                </tr>
+                <tr>
+                  <td>Python</td>
+                  <td>Programming</td>
+                  <td><span class="level-badge advanced">Advanced</span></td>
+                </tr>
+                <tr>
+                  <td>SQL</td>
+                  <td>Database</td>
+                  <td><span class="level-badge intermediate">Intermediate</span></td>
+                </tr>
+                <tr>
+                  <td>Linux</td>
+                  <td>Operating System</td>
+                  <td><span class="level-badge intermediate">Intermediate</span></td>
+                </tr>
+                <tr>
+                  <td>HTML / CSS / JS</td>
+                  <td>Web Development</td>
+                  <td><span class="level-badge intermediate">Intermediate</span></td>
+                </tr>
+                <tr>
+                  <td>Algorithms</td>
+                  <td>CS Core</td>
+                  <td><span class="level-badge advanced">Advanced</span></td>
+                </tr>
+                <tr>
+                  <td>Data Structures</td>
+                  <td>CS Core</td>
+                  <td><span class="level-badge advanced">Advanced</span></td>
+                </tr>
+                <tr>
+                  <td>Embedded C</td>
+                  <td>Hardware</td>
+                  <td><span class="level-badge beginner">Beginner</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- CV -->
-    <section id="cv" class="container section card reveal">
-      <h2>Curriculum Vitae</h2>
-      <div class="grid-2">
-        <div>
-          <h3>Education</h3>
-          <p class="muted">B.Sc — Computer Science & Engineering, Daffodil International University (CGPA: 3.02)</p>
-          <p class="muted">HSC — Uttara High School & College (GPA: 4.63)</p>
-          <p class="muted">SSC — Uttara High School (GPA: 4.51)</p>
+    <div class="section-divider">
+      <div class="divider-line"></div>
+    </div>
 
-          <h3>Experience</h3>
-          <p class="muted">Tuition teacher (2021–2024) — mentoring students, lesson planning, communication.</p>
+    <!-- ===== CV / EDUCATION (FUTURISTIC) ===== -->
+    <section id="cv" class="section-wrap">
+      <div class="cv-futuristic reveal-up">
+        <div class="cv-glow-orb orb-1" aria-hidden="true"></div>
+        <div class="cv-glow-orb orb-2" aria-hidden="true"></div>
 
-          <h3>Leadership</h3>
-          <p class="muted">Class Representative — organized workshops and coordinated with faculty.</p>
+        <div class="cv-header-bar">
+          <p class="section-tag center light">Curriculum Vitae</p>
+          <h2 class="section-title center light">Education &amp; Experience</h2>
         </div>
 
-        <div>
-          <h3>Summary</h3>
-          <p class="muted">Motivated 3rd-year CSE student applying theory to projects and learning full-stack development basics.</p>
+        <div class="cv-bento-grid">
+          <!-- Left: Futuristic Timeline -->
+          <div class="cv-panel">
+            <div class="cv-panel-head">
+              <span class="cv-index">01</span>
+              <h3 class="cv-heading light">Education</h3>
+            </div>
+            <ol class="futuristic-timeline">
+              <li>
+                <span class="timeline-node"></span>
+                <span class="cv-year">2022 - Present</span>
+                <p class="cv-text light">B.Sc in Computer Science &amp; Engineering<br />Daffodil International
+                  University (CGPA: 3.02)</p>
+              </li>
+              <li>
+                <span class="timeline-node"></span>
+                <span class="cv-year">2019 - 2021</span>
+                <p class="cv-text light">HSC: Uttara High School &amp; College (GPA: 4.63)</p>
+              </li>
+              <li>
+                <span class="timeline-node"></span>
+                <span class="cv-year">2017 - 2019</span>
+                <p class="cv-text light">SSC: Uttara High School (GPA: 4.51)</p>
+              </li>
+            </ol>
 
-          <h3>Languages</h3>
-          <p class="muted">Bangla • English • Hindi • Spanish</p>
+            <div class="cv-panel-head" style="margin-top: 28px;">
+              <span class="cv-index">02</span>
+              <h3 class="cv-heading light">Experience</h3>
+            </div>
+            <div class="cv-glass-card">
+              <span class="cv-year">2021 - 2024</span>
+              <p class="cv-text light">Tuition Teacher: mentoring students, lesson planning, and communication skills.
+              </p>
+            </div>
+          </div>
 
-          <h3>References</h3>
-          <p class="muted"><strong>Mr. Mahmudul Hasan</strong> — hasan.eng@diu.edu.bd</p>
-          <p class="muted"><strong>Mr. Tanim Ahmed</strong> — tanimahmed.cse@diu.bd</p>
+          <!-- Right: Profile Bento -->
+          <div class="cv-panel">
+            <div class="cv-panel-head">
+              <span class="cv-index">03</span>
+              <h3 class="cv-heading light">Summary</h3>
+            </div>
+            <div class="cv-glass-card">
+              <p class="cv-text light">Motivated CSE student applying theory to real projects and building full-stack
+                engineering skills.</p>
+            </div>
+
+            <div class="cv-panel-head" style="margin-top: 24px;">
+              <span class="cv-index">04</span>
+              <h3 class="cv-heading light">Leadership</h3>
+            </div>
+            <div class="cv-glass-card">
+              <p class="cv-text light">Class Representative: organized workshops and coordinated with faculty.</p>
+            </div>
+
+            <div class="cv-panel-head" style="margin-top: 24px;">
+              <span class="cv-index">05</span>
+              <h3 class="cv-heading light">Languages</h3>
+            </div>
+            <div class="cv-lang-grid">
+              <span class="cv-lang-pill">Bangla (Native)</span>
+              <span class="cv-lang-pill">English (Fluent)</span>
+              <span class="cv-lang-pill">Hindi (Conversational)</span>
+              <span class="cv-lang-pill">Spanish (Basic)</span>
+            </div>
+
+            <div class="cv-panel-head" style="margin-top: 24px;">
+              <span class="cv-index">06</span>
+              <h3 class="cv-heading light">References</h3>
+            </div>
+            <div class="cv-glass-card">
+              <p class="cv-text light"><strong>Mr. Mahmudul Hasan:</strong> <a class="cv-mail"
+                  href="mailto:hasan.eng@diu.edu.bd">hasan.eng@diu.edu.bd</a></p>
+              <p class="cv-text light" style="margin-top:6px;"><strong>Mr. Tanim Ahmed:</strong> <a class="cv-mail"
+                  href="mailto:tanimahmed.cse@diu.bd">tanimahmed.cse@diu.bd</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="download-row center">
+          <a class="btn cv-btn" href="https://drive.google.com/uc?export=download&id=1brrwVpmoLIYWaFWHMk8vuH5tX-eML8Lt"
+            target="_blank" rel="noopener">
+            <span>Download Full CV</span>
+          </a>
         </div>
       </div>
-
-      <div class="download-row">
-  <a class="btn"
-     href="https://drive.google.com/uc?export=download&id=1brrwVpmoLIYWaFWHMk8vuH5tX-eML8Lt"
-     target="_blank"
-     rel="noopener">
-    Download original CV
-  </a>
-</div>
-
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects" class="container section reveal">
-      <h2>Projects</h2>
-      <p class="muted">Click a project to open details.</p>
+    <div class="section-divider">
+      <div class="divider-line"></div>
+    </div>
 
-      <div class="projects-grid">
-        <!-- project cards -->
-        <article class="project-card"
-         data-title="SSMS — Smart Student Management System"
-         data-desc="Description: AI-powered student management platform enabling admins, teachers, and students to manage admissions, attendance, marks, and assignments efficiently.
-         
-         Technologies: Python, AI, Computer Vision, SQL, Web Development"
-         data-link="#">
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications" class="section-wrap">
+      <p class="section-tag center reveal-up">Certifications</p>
+      <h2 class="section-title center reveal-up delay-1">Professional Credentials</h2>
 
-
-          <div class="project-media" aria-hidden="true"></div>
-          <h3>Project 1</h3>
-          <p class="muted small-text">Python, AI, Computer Vision, SQL, Web Development</p>
+      <div class="cert-grid">
+        <article class="cert-card reveal-left" tabindex="0" role="button" data-cert-img="asset/AWS certificate.png"
+          data-cert-title="AWS Cloud Foundation" data-cert-issuer="National Cyber Security Agency">
+          <div class="cert-img-wrap">
+            <img src="asset/AWS certificate.png" alt="AWS Cloud Foundation Certificate" />
+            <span class="cert-zoom-hint">Click to view full certificate</span>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">National Cyber Security Agency</span>
+            <h3 class="cert-name">AWS Cloud Foundation</h3>
+            <p class="cert-desc">Successfully completed 7-day intensive training on AWS Cloud Foundation covering core
+              cloud concepts, AWS services, security, and architecture.</p>
+            <div class="cert-meta">
+              <span class="cert-detail">Score: <strong>100/100</strong></span>
+              <span class="cert-detail">Certificate ID: <strong>7419</strong></span>
+            </div>
+          </div>
         </article>
 
-        <article class="project-card" data-title="DBTCS — Density-Based Traffic Control System" data-desc="Description: Real-time traffic signal system that adjusts signal timings based on vehicle density to reduce congestion and optimize traffic flow.
-         
-        Technologies: PIC Microcontroller, Sensors, Embedded C" data-link="#">
-          <div class="project-media" aria-hidden="true"></div>
-          <h3>Project 2</h3>
-          <p class="muted small-text">PIC Microcontroller, Sensors, Embedded C</p>
-        </article>
-
-        <article class="project-card" data-title="Banglish: Custom Programming Language" data-desc="Description: A Bengali-transliterated programming language built with Python and Lark parser. Supports loops, conditionals, functions, and basic operations for educational and experimental purposes.
-        
-        Technologies: Python, Lark Parser, Compiler Concepts" data-link="#">
-          <div class="project-media" aria-hidden="true"></div>
-          <h3>Project 3</h3>
-          <p class="muted small-text">Python, Lark Parser, Compiler Concepts</p>
+        <article class="cert-card reveal-right" tabindex="0" role="button"
+          data-cert-img="asset/Sales professionals certificate.png"
+          data-cert-title="National Skills Certificate: Sales Professional Level 3"
+          data-cert-issuer="NSDA, Prime Minister's Office">
+          <div class="cert-img-wrap">
+            <img src="asset/Sales professionals certificate.png"
+              alt="National Skills Certificate: Sales Professional" />
+            <span class="cert-zoom-hint">Click to view full certificate</span>
+          </div>
+          <div class="cert-info">
+            <span class="cert-issuer">NSDA, Prime Minister's Office</span>
+            <h3 class="cert-name">National Skills Certificate: Sales Professional Level 3</h3>
+            <p class="cert-desc">Awarded by the National Skills Development Authority under Bangladesh National
+              Qualification Framework (BNQF) for 360 hours of professional training.</p>
+            <div class="cert-meta">
+              <span class="cert-detail">Reg: <strong>REG-AF-SP-L3-004643</strong></span>
+              <span class="cert-detail">Valid until: <strong>18-07-2031</strong></span>
+            </div>
+          </div>
         </article>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact" class="container section card reveal">
-      <h2>Contact</h2>
-      <div class="grid-2">
-        <div>
-          <p><strong>Email:</strong> <a href="abirhasanmahin228@gmail.com">shykhamosharef321@gmail.com</a></p>
-          <p><strong>Phone:</strong> +8801865960688</p>
-          <p><strong>Location:</strong> 351, East Kazipara, Mirpur, Dhaka-1216</p>
-        </div>
-
-        <div>
-          <form id="contact-form">
-            <input id="sub" name="subject" placeholder="Subject" required />
-            <textarea id="msg" name="message" placeholder="Your message" required></textarea>
-            <button class="btn" type="submit">Send email</button>
-          </form>
-        </div>
-      </div>
-    </section>
   </main>
 
+  <!-- ===== FOOTER ===== -->
   <footer class="footer">
-    <div>Designed © Shykha Bintey Mosharef. All rights reserved.</div>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <span class="footer-brand">Shykha<span class="brand-dot">.</span>dev</span>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="projects.html">Projects</a>
+          <a href="contact.html">Contact</a>
+          <a href="https://github.com/Shykha-mosharef" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2026 Shykha Bintey Mosharef. All rights reserved.</span>
+      </div>
+    </div>
   </footer>
 
-  <!-- project modal -->
-  <div id="project-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
-    <div class="modal-content">
-      <button id="modal-close" class="modal-close" aria-label="Close">✕</button>
-      <h3 id="modal-title"></h3>
-      <p id="modal-desc"></p>
-      <a id="modal-link" class="btn" href="#" target="_blank" rel="noopener">View project</a>
+  <!-- ===== CERTIFICATE FULL VIEW MODAL ===== -->
+  <div id="cert-modal" class="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-overlay"></div>
+    <div class="modal-content cert-modal-content">
+      <button id="cert-modal-close" class="modal-close" aria-label="Close">&times;</button>
+      <div class="cert-modal-header">
+        <span class="cert-issuer" id="cert-modal-issuer"></span>
+        <h3 id="cert-modal-title"></h3>
+      </div>
+      <div class="cert-modal-body">
+        <img id="cert-modal-img" src="" alt="Full Certificate View" />
+      </div>
     </div>
   </div>
 
-  <!-- External script -->
+  <!-- ===== SCROLL PROGRESS BAR ===== -->
+  <div class="scroll-progress" id="scroll-progress"></div>
+
   <script src="script.js"></script>
 </body>
+
 </html>
